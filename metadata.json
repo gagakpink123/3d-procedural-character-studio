@@ -1,0 +1,6 @@
+{
+  "name": "3D GLB Procedural Character Studio",
+  "description": "Interactive 3D character viewer and procedural animator using Three.js WebGPURenderer with automatic WebGL fallback, GLB upload, wireframe solid mode, and desktop/mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
